@@ -29,7 +29,7 @@ The project explores how computer vision and hand tracking can make human-comput
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/aawezahmed1980-rgb/Virtual-Cursor.git
 ```
 
 ### 2. Navigate to the project folder
